@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OMAR STORE - شحن روبكس</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <div class="header-content">
+        <h1><i class="fas fa-gamepad"></i> OMAR STORE</h1>
+        <p>متجر شحن روبكس الرسمي - Roblox Top Up</p>
+    </div>
+</header>
+
+<section class="owner-info">
+    <div class="contact-info">
+        <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <span>01287754157</span>
+        </div>
+        <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>aljnmr706@gmail.com</span>
+        </div>
+        <div class="contact-item">
+            <i class="fab fa-facebook"></i>
+            <a href="https://www.facebook.com/share/1E9Q5FtKuG/" target="_blank">صفحتنا على فيسبوك</a>
+        </div>
+    </div>
+</section>
+
+<section class="payment-methods">
+    <h2><i class="fas fa-credit-card"></i> طرق الدفع المتاحة:</h2>
+    <div class="payment-icons">
+        <div class="payment-method">
+            <div class="payment-icon" style="background-color: #e60000;">
+                <i class="fas fa-mobile-alt"></i>
+            </div>
+            <span class="method-name">فودافون كاش</span>
+            <span class="method-number">01287754157</span>
+        </div>
+        <div class="payment-method">
+            <div class="payment-icon" style="background-color: #ff6600;">
+                <i class="fas fa-wallet"></i>
+            </div>
+            <span class="method-name">اورنچ كاش</span>
+            <span class="method-number">01287754157</span>
+        </div>
+        <div class="payment-method">
+            <div class="payment-icon" style="background-color: #2d5aa0;">
+                <i class="fas fa-university"></i>
+            </div>
+            <span class="method-name">تحويل بنكي</span>
+            <span class="method-number">(اتصل للاستعلام)</span>
+        </div>
+    </div>
+    <div class="payment-note">
+        <p><i class="fas fa-user"></i> <strong>الاسم: عمر محمد</strong></p>
+        <p><i class="fas fa-info-circle"></i> بعد التحويل، يرجى حفظ إيصال الدفع أو أخذ سكرين شوت</p>
+    </div>
+</section>
+
+<section class="packs-container">
+    <h2><i class="fas fa-gift"></i> اختر باقة الروبكس المناسبة:</h2>
+    <main class="packs" id="packCards">
+        <div class="card" onclick="selectPack(125)">
+            <div class="card-header">
+                <h2>125 Robux</h2>
+                <div class="robux-icon">R$</div>
+            </div>
+            <div class="card-body">
+                <span class="price">40 Coins</span>
+                <span class="method"><i class="fas fa-mobile-alt"></i> فودافون/اورنچ كاش</span>
+                <div class="card-footer">
+                    <span class="approx">~35 جنيه</span>
+                </div>
+            </div>
+        </div>
+        <div class="card" onclick="selectPack(250)">
+            <div class="card-header">
+                <h2>250 Robux</h2>
+                <div class="robux-icon">R$</div>
+            </div>
+            <div class="card-body">
+                <span class="price">80 Coins</span>
+                <span class="method"><i class="fas fa-mobile-alt"></i> فودافون/اورنچ كاش</span>
+                <div class="card-footer">
+                    <span class="approx">~70 جنيه</span>
+                </div>
+            </div>
+        </div>
+        <div class="card" onclick="selectPack(500)">
+            <div class="card-header">
+                <h2>500 Robux</h2>
+                <div class="robux-icon">R$</div>
+            </div>
+            <div class="card-body">
+                <span class="price">160 Coins</span>
+                <span class="method"><i class="fas fa-mobile-alt"></i> فودافون/اورنچ كاش</span>
+                <div class="card-footer">
+                    <span class="approx">~140 جنيه</span>
+                </div>
+            </div>
+        </div>
+        <div class="card" onclick="selectPack(750)">
+            <div class="card-header">
+                <h2>750 Robux</h2>
+                <div class="robux-icon">R$</div>
+            </div>
+            <div class="card-body">
+                <span class="price">240 Coins</span>
+                <span class="method"><i class="fas fa-mobile-alt"></i> فودافون/اورنچ كاش</span>
+                <div class="card-footer">
+                    <span class="approx">~210 جنيه</span>
+                </div>
+            </div>
+        </div>
+        <div class="card" onclick="selectPack(1000)">
+            <div class="card-header">
+                <h2>1000 Robux</h2>
+                <div class="robux-icon">R$</div>
+            </div>
+            <div class="card-body">
+                <span class="price">360 Coins</span>
+                <span class="method"><i class="fas fa-mobile-alt"></i> فودافون/اورنچ كاش</span>
+                <div class="card-footer">
+                    <span class="approx">~315 جنيه</span>
+                </div>
+            </div>
+        </div>
+    </main>
+</section>
+
+<section class="order hidden" id="orderForm">
+    <div class="order-container">
+        <h2><i class="fas fa-shopping-cart"></i> تفاصيل الطلب</h2>
+        
+        <div class="order-summary">
+            <div class="summary-box">
+                <h3 id="packInfo"></h3>
+                <div class="payment-details">
+                    <div class="detail-item">
+                        <i class="fas fa-money-bill-wave"></i>
+                        <div>
+                            <strong>طريقة الدفع:</strong>
+                            <span>فودافون كاش أو اورنچ كاش</span>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <strong>رقم التحويل:</strong>
+                            <span class="highlight">01287754157</span>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-user"></i>
+                        <div>
+                            <strong>اسم المستلم:</strong>
+                            <span>عمر محمد</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="instructions-box">
+                <h4><i class="fas fa-exclamation-circle"></i> تعليمات مهمة:</h4>
+                <ol class="instructions-list">
+                    <li>قم بالتحويل على الرقم أعلاه</li>
+                    <li>احفظ إيصال الدفع أو خذ سكرين شوت</li>
+                    <li>املأ البيانات أدناه بدقة</li>
+                    <li>سنتواصل معك خلال 24 ساعة للتأكيد</li>
+                    <li>احتفظ برقم هاتفك للتواصل</li>
+                </ol>
+            </div>
+        </div>
+        
+        <div class="order-form">
+            <div class="form-group">
+                <label for="username"><i class="fas fa-user"></i> اسم مستخدم Roblox:</label>
+                <input type="text" id="username" placeholder="اكتب اسمك في روبلكس كما هو">
+            </div>
+            
+            <div class="form-group">
+                <label for="contact"><i class="fas fa-phone"></i> رقم هاتفك:</label>
+                <input type="text" id="contact" placeholder="رقم الهاتف الذي ستتلقى عليه التأكيد">
+            </div>
+            
+            <div class="form-group">
+                <label for="payment-method"><i class="fas fa-credit-card"></i> طريقة الدفع المستخدمة:</label>
+                <select id="payment-method">
+                    <option value="">-- اختر طريقة الدفع --</option>
+                    <option value="vodafone">فودافون كاش</option>
+                    <option value="orange">اورنچ كاش</option>
+                    <option value="bank">تحويل بنكي</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="transaction-note"><i class="fas fa-receipt"></i> ملاحظات حول التحويل (اختياري):</label>
+                <textarea id="transaction-note" placeholder="مثال: وقت التحويل، رقم العملية، أي ملاحظات..."></textarea>
+                <small class="hint">يرجى ذكر إذا أخذت سكرين شوت للإيصال</small>
+            </div>
+            
+            <div class="form-actions">
+                <button class="back-btn" onclick="goBackToPacks()"><i class="fas fa-arrow-right"></i> العودة للباقات</button>
+                <button class="submit-btn" onclick="sendOrder()"><i class="fas fa-paper-plane"></i> تأكيد الطلب</button>
+            </div>
+            
+            <p id="msg" class="message"></p>
+        </div>
+    </div>
+</section>
+
+<div id="adminBtn" onclick="toggleAdmin()">
+    <i class="fas fa-cog"></i>
+</div>
+
+<section class="admin hidden" id="adminPanel">
+    <div class="admin-container">
+        <h2><i class="fas fa-user-shield"></i> لوحة التحكم - الأدمن</h2>
+        
+        <div class="admin-login" id="loginSection">
+            <div class="login-box">
+                <h3>تسجيل الدخول</h3>
+                <input type="password" id="adminPass" placeholder="أدخل كلمة مرور الأدمن">
+                <button class="login-btn" onclick="loginAdmin()"><i class="fas fa-sign-in-alt"></i> دخول</button>
+            </div>
+        </div>
+
+        <div id="adminArea" class="hidden">
+            <div class="admin-header">
+                <h3><i class="fas fa-tachometer-alt"></i> لوحة التحكم</h3>
+                <button class="logout-btn" onclick="logoutAdmin()"><i class="fas fa-sign-out-alt"></i> خروج</button>
+            </div>
+            
+            <div class="stats-container" id="stats">
+                <h3><i class="fas fa-chart-bar"></i> إحصائيات الطلبات</h3>
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <span class="stat-number" id="totalOrders">0</span>
+                        <span class="stat-label">إجمالي الطلبات</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-number" id="pendingOrders">0</span>
+                        <span class="stat-label">قيد الانتظار</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-number" id="completedOrders">0</span>
+                        <span class="stat-label">مكتملة</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-number" id="vodafoneOrders">0</span>
+                        <span class="stat-label">فودافون كاش</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="orders-table-container">
+                <div class="table-header">
+                    <h3><i class="fas fa-list"></i> جميع الطلبات</h3>
+                    <div class="table-actions">
+                        <button class="refresh-btn" onclick="loadOrders()"><i class="fas fa-sync"></i> تحديث</button>
+                        <button class="export-btn" onclick="exportOrders()"><i class="fas fa-download"></i> تصدير</button>
+                    </div>
+                </div>
+                
+                <div class="table-wrapper">
+                    <table class="orders-table">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>المستخدم</th>
+                                <th>Robux</th>
+                                <th>Coins</th>
+                                <th>رقم الهاتف</th>
+                                <th>طريقة الدفع</th>
+                                <th>الحالة</th>
+                                <th>ملاحظات</th>
+                                <th>التاريخ</th>
+                                <th>إجراءات</th>
+                            </tr>
+                        </thead>
+                        <tbody id="ordersBody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
